@@ -1,0 +1,10 @@
+**# > Semana del 28/09/2020 al 04/10/2020**
+> > Durante esta semana, descargue el Neo4j en el Ordenador(mac) y estuve probando comandos y creando nodos con algún video de youtube para conocer el entorno.
+***
+
+**# > Semana del 05/10/2020 al 11/10/2020**
+> > Durante esta semana, realice el tutorial de Neo4j tanto la version 3.5 como la version 4.0. También estuve buscando una base de datos en Kaggle que fuese sobre jugadores de futbol y estuve arreglándola para que tuviese las columnas que yo quería para aplicarlo a las propiedades de cada nodo.
+***
+
+**# > Semana del 12/10/2020 al 18/10/2020**
+> > Durante esta semana, me presente al examen del certificado profesional de Neo4j consiguiendo aprobar y consiguiendo ser un miembro más de la comunidad. También estuve probando comandos para introducir la base de datos desde un archivo csv exportándolo a Neo4j teniéndola ya introducida.
