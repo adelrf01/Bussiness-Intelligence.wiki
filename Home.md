@@ -8,5 +8,5 @@
 
 **# > Semana del 12/10/2020 al 18/10/2020**
 > > Durante esta semana, me presente al examen del certificado profesional de Neo4j consiguiendo aprobar y consiguiendo ser un miembro más de la comunidad. También estuve probando comandos para introducir la base de datos desde un archivo csv exportándolo a Neo4j teniéndola ya introducida.
-**# > Semana del 19/10/2020 al 25/10/2020**
+**# Semana del 19/10/2020 al 25/10/2020**
 > > Durante esta semana, estuve explorando el driver de neo4j para node js(lado del servidor de la aplicación web).
