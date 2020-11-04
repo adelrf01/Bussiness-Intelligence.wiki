@@ -15,4 +15,8 @@
 ***
 
 **# > Semana del 26/10/2020 al 01/11/2020**
-> > Durante esta semana, estuve creando la imagen del frontend para ir avanzando con la aplicacion web
+> > Durante esta semana, estuve creando la imagen del frontend para ir avanzando con la aplicación web
+***
+
+# **Semana del 02/11/2020 al 08/11/2020**
+> > Durante esta semana, seguiré el desarrollo del frontend(imagen de la aplicación) en junto con la implementación de mas peticiones a la base de datos por medio del backend(node js).
