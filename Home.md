@@ -19,4 +19,4 @@
 ***
 
 **# > Semana del 02/11/2020 al 08/11/2020**
-> > Durante esta semana, seguiré el desarrollo del frontend(imagen de la aplicación) en junto con la implementación de mas peticiones a la base de datos por medio del backend(node js).
+> > Durante esta semana, seguiré el desarrollo del frontend(imagen de la aplicación) en junto con la implementación de mas peticiones a la base de datos por medio del backend(node js). También se amplió un capítulo en el cuaderno de laboratorio haciendo un análisis profundo del documental "El dilema social" y haciendo una critica propia.
