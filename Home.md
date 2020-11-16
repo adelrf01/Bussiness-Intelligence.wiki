@@ -20,3 +20,11 @@
 
 **# > Semana del 02/11/2020 al 08/11/2020**
 > > Durante esta semana, seguiré el desarrollo del frontend(imagen de la aplicación) en junto con la implementación de mas peticiones a la base de datos por medio del backend(node js). También se amplió un capítulo en el cuaderno de laboratorio haciendo un análisis profundo del documental "El dilema social" y haciendo una critica propia.
+***
+
+**# > Semana del 08/11/2020 al 15/11/2020**
+> > Durante esta semana se terminó el desarrollo de la aplicacion web. Aun queda dejarla "mas bonita" en tema de colores y de estetica pero en terminos de funcionalidad esta acabada.
+***
+
+**# > Semana del 16/11/2020 al 22/11/2020**
+> > Se desarrollara la memoria de la aplicación web donde se explicará profundamente el problema que da pie a la creación de esta app, el funcionamiento de la aplicacion explicando como funciona a nivel de codigo y finalmente como funciona a nivel de aplicacion.
