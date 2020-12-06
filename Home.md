@@ -28,3 +28,9 @@
 
 **# > Semana del 16/11/2020 al 22/11/2020**
 > > Se desarrollara la memoria de la aplicación web donde se explicará profundamente el problema que da pie a la creación de esta app, el funcionamiento de la aplicacion explicando como funciona a nivel de codigo y finalmente como funciona a nivel de aplicacion.
+***
+**# > Semana del 23/11/2020 al 29/11/2020**
+> > Continuar desarrollando la memoria y la presentacion de esta y paliar algun error que salga en la aplicacion.
+***
+**# > Semana del 30/11/2020 al 06/12/2020**
+> > Terminar presentacion y memoria de la aplicacion.
